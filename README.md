@@ -1,1 +1,1 @@
-# TradeGeniX-AI
+# TradeGeniX-AI.
